@@ -30,3 +30,10 @@
 
 Результати порівняння:
 <img width="891" height="152" alt="image" src="https://github.com/user-attachments/assets/c9716580-37ee-48ad-a41c-bf1f0aef70d1" />
+<img width="545" height="597" alt="image" src="https://github.com/user-attachments/assets/659101be-57f2-4c1b-b26a-376f3368671a" />
+
+# Висновок:
+1. Похибка зменшується із зростанням p (кількості регістрів).
+2. Час зростає незначно.
+3. Для великих даних HLL дає істотну економію пам’яті при мінімальній похибці (<1%).
+
